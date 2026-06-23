@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { SalonInput, GeneratedOutput } from "@/lib/types";
+import { SalonInput } from "@/lib/types";
+import { generateCopy } from "@/lib/generator";
 import { SalonForm } from "@/components/form/SalonForm";
 import { GeneratingState } from "@/components/GeneratingState";
 import { TiltCard } from "@/components/ui/TiltCard";
@@ -29,34 +30,19 @@ const FEATURES = [
 export function HomePageContent() {
   const router = useRouter();
   const [phase, setPhase] = useState<Phase>("idle");
-  const [error, setError] = useState<string | null>(null);
 
   async function handleGenerate(input: SalonInput) {
     setPhase("generating");
-    setError(null);
 
-    try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(input),
-      });
+    // Show the loading animation for a premium feel
+    await new Promise((resolve) => setTimeout(resolve, 2200));
 
-      if (!res.ok) {
-        const data = await res.json().catch(() => ({}));
-        throw new Error((data as { error?: string }).error || `Server error (${res.status})`);
-      }
+    const result = generateCopy(input);
 
-      const result: GeneratedOutput = await res.json();
+    sessionStorage.setItem("glowsite_output", JSON.stringify(result));
+    sessionStorage.setItem("glowsite_input", JSON.stringify(input));
 
-      sessionStorage.setItem("glowsite_output", JSON.stringify(result));
-      sessionStorage.setItem("glowsite_input", JSON.stringify(input));
-
-      router.push("/generate");
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
-      setPhase("idle");
-    }
+    router.push("/generate");
   }
 
   const doubled = [...TICKER_ITEMS, ...TICKER_ITEMS];
@@ -138,24 +124,6 @@ export function HomePageContent() {
             </div>
           </TiltCard>
         </div>
-
-        {/* Error state */}
-        {error && (
-          <div
-            className="animate-fade-up px-5 py-4 rounded-xl"
-            style={{
-              background: "rgba(244,63,94,0.06)",
-              border: "1px solid rgba(244,63,94,0.2)",
-            }}
-          >
-            <p
-              className="font-body text-sm text-center"
-              style={{ color: "rgba(244,63,94,0.9)", lineHeight: 1.6 }}
-            >
-              {error}
-            </p>
-          </div>
-        )}
 
         {/* Ticker */}
         <div className="animate-fade-up delay-400">
