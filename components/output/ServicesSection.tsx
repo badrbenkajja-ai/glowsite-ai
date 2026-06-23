@@ -13,9 +13,9 @@ export function ServicesSection({ data }: { data: ServiceItem[] }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(244,63,94,0.12)", border: "1px solid rgba(244,63,94,0.2)" }}
+            style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.18)" }}
           >
-            <Scissors size={12} style={{ color: "var(--rose)" }} />
+            <Scissors size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">Services</span>
         </div>
@@ -24,7 +24,7 @@ export function ServicesSection({ data }: { data: ServiceItem[] }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.2), rgba(184,148,31,0.1), transparent)" }}
       />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -37,8 +37,8 @@ export function ServicesSection({ data }: { data: ServiceItem[] }) {
               border: "1px solid rgba(255,255,255,0.06)",
             }}
             onMouseEnter={(e) => {
-              (e.currentTarget as HTMLDivElement).style.borderColor = "rgba(244,63,94,0.22)";
-              (e.currentTarget as HTMLDivElement).style.background = "rgba(244,63,94,0.04)";
+              (e.currentTarget as HTMLDivElement).style.borderColor = "rgba(212,175,55,0.2)";
+              (e.currentTarget as HTMLDivElement).style.background = "rgba(212,175,55,0.04)";
               (e.currentTarget as HTMLDivElement).style.transform = "translateY(-2px)";
             }}
             onMouseLeave={(e) => {

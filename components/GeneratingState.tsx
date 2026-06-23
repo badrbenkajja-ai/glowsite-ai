@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 const STEPS = [
-  { icon: "◈", text: "Analyzing your salon profile…" },
+  { icon: "◈", text: "Analyzing your business profile…" },
   { icon: "✦", text: "Crafting your headline & story…" },
   { icon: "◉", text: "Writing services & testimonials…" },
   { icon: "◇", text: "Polishing SEO & final copy…" },
@@ -41,7 +41,7 @@ export function GeneratingState() {
         <div
           className="absolute inset-0 rounded-full"
           style={{
-            background: "radial-gradient(circle, rgba(244,63,94,0.15) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 70%)",
             animation: "glow-breathe 2s ease-in-out infinite",
           }}
         />
@@ -61,15 +61,15 @@ export function GeneratingState() {
           />
           <defs>
             <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#F43F5E" />
-              <stop offset="100%" stopColor="#8B5CF6" />
+              <stop offset="0%" stopColor="#B8941F" />
+              <stop offset="100%" stopColor="#F5E7A1" />
             </linearGradient>
           </defs>
         </svg>
         {/* Center icon */}
         <span
           className="font-mono relative"
-          style={{ color: "var(--rose)", fontSize: "1.25rem", zIndex: 1 }}
+          style={{ color: "#D4AF37", fontSize: "1.25rem", zIndex: 1 }}
         >
           {STEPS[step]?.icon}
         </span>
@@ -102,8 +102,8 @@ export function GeneratingState() {
             className="h-full rounded-full transition-all duration-200"
             style={{
               width: `${progress}%`,
-              background: "linear-gradient(90deg, #F43F5E, #8B5CF6)",
-              boxShadow: "0 0 12px rgba(244,63,94,0.5)",
+              background: "linear-gradient(90deg, #B8941F, #D4AF37, #F5E7A1)",
+              boxShadow: "0 0 10px rgba(212,175,55,0.4)",
             }}
           />
         </div>
@@ -113,8 +113,8 @@ export function GeneratingState() {
               key={i}
               className="w-1.5 h-1.5 rounded-full transition-all duration-300"
               style={{
-                background: i <= step ? "var(--rose)" : "rgba(255,255,255,0.1)",
-                boxShadow: i === step ? "0 0 8px rgba(244,63,94,0.7)" : "none",
+                background: i <= step ? "#D4AF37" : "rgba(255,255,255,0.08)",
+                boxShadow: i === step ? "0 0 8px rgba(212,175,55,0.6)" : "none",
               }}
             />
           ))}

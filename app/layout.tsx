@@ -21,9 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GlowSite AI — Premium Salon Copy Generator",
+  title: "GlowSite AI — Premium Beauty Business Copy Generator",
   description:
-    "AI-crafted website copy for your salon. Hero, About, Services, Testimonials, FAQ, CTA, and SEO — generated in seconds.",
+    "Generate premium website copy for salons, spas, barbershops, beauty clinics & nail studios. Hero, About, Services, Testimonials, FAQ, CTA, and SEO — in seconds.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

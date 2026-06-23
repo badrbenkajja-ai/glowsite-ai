@@ -15,9 +15,9 @@ export function SEOMeta({ data }: { data: SEOOutput }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(139,92,246,0.12)", border: "1px solid rgba(139,92,246,0.22)" }}
+            style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.16)" }}
           >
-            <Search size={12} style={{ color: "var(--violet)" }} />
+            <Search size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">SEO Metadata</span>
         </div>
@@ -26,7 +26,7 @@ export function SEOMeta({ data }: { data: SEOOutput }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.2), rgba(184,148,31,0.1), transparent)" }}
       />
 
       <div className="space-y-4">

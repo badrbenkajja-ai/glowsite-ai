@@ -13,9 +13,9 @@ export function TestimonialsSection({ data }: { data: Testimonial[] }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(245,158,11,0.12)", border: "1px solid rgba(245,158,11,0.22)" }}
+            style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.18)" }}
           >
-            <Star size={12} style={{ color: "var(--amber)" }} />
+            <Star size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">Testimonials</span>
         </div>
@@ -24,7 +24,7 @@ export function TestimonialsSection({ data }: { data: Testimonial[] }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.2), rgba(184,148,31,0.1), transparent)" }}
       />
 
       <div className="space-y-3">
@@ -39,7 +39,7 @@ export function TestimonialsSection({ data }: { data: Testimonial[] }) {
           >
             <div
               className="absolute left-0 top-3 bottom-3 w-0.5 rounded-full"
-              style={{ background: "linear-gradient(180deg, var(--rose), var(--violet))", opacity: 0.6 }}
+              style={{ background: "linear-gradient(180deg, #D4AF37, #B8941F)", opacity: 0.5 }}
             />
             <p
               className="font-display mb-3"

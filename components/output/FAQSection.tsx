@@ -15,9 +15,9 @@ export function FAQSection({ data }: { data: FAQItem[] }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(99,102,241,0.12)", border: "1px solid rgba(99,102,241,0.22)" }}
+            style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.16)" }}
           >
-            <MessageCircle size={12} style={{ color: "var(--indigo)" }} />
+            <MessageCircle size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">FAQ</span>
         </div>
@@ -26,7 +26,7 @@ export function FAQSection({ data }: { data: FAQItem[] }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.2), rgba(184,148,31,0.1), transparent)" }}
       />
 
       <div className="space-y-2">
@@ -37,8 +37,8 @@ export function FAQSection({ data }: { data: FAQItem[] }) {
               key={i}
               className="rounded-xl overflow-hidden transition-all duration-250"
               style={{
-                border: isOpen ? "1px solid rgba(244,63,94,0.25)" : "1px solid rgba(255,255,255,0.06)",
-                background: isOpen ? "rgba(244,63,94,0.04)" : "rgba(255,255,255,0.025)",
+                border: isOpen ? "1px solid rgba(212,175,55,0.22)" : "1px solid rgba(255,255,255,0.06)",
+                background: isOpen ? "rgba(212,175,55,0.04)" : "rgba(255,255,255,0.025)",
               }}
             >
               <button

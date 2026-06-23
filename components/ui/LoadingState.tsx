@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Sparkles } from "lucide-react";
 
 const STAGES = [
-  "Analyzing your salon's identity...",
+  "Analyzing your business identity...",
   "Crafting hero copy...",
   "Writing about section...",
   "Building service listings...",
@@ -39,19 +39,19 @@ export function LoadingState() {
       {/* Generating indicator card */}
       <div
         className="glass-card p-5 animate-fade-in"
-        style={{ borderColor: "rgba(244,63,94,0.18)" }}
+        style={{ borderColor: "rgba(212,175,55,0.15)" }}
       >
         <div className="flex items-center gap-4">
           <div
             className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
             style={{
-              background: "linear-gradient(135deg, rgba(244,63,94,0.18), rgba(139,92,246,0.18))",
-              border: "1px solid rgba(244,63,94,0.25)",
+              background: "linear-gradient(135deg, rgba(212,175,55,0.12), rgba(184,148,31,0.08))",
+              border: "1px solid rgba(212,175,55,0.2)",
             }}
           >
             <Sparkles
               size={17}
-              style={{ color: "var(--rose)", animation: "spin-slow 3s linear infinite" }}
+              style={{ color: "#D4AF37", animation: "spin-slow 3s linear infinite" }}
             />
           </div>
 
@@ -75,7 +75,7 @@ export function LoadingState() {
                 className="h-full rounded-full"
                 style={{
                   width: `${progress}%`,
-                  background: "linear-gradient(90deg, var(--rose), var(--violet))",
+                  background: "linear-gradient(90deg, #B8941F, #D4AF37, #F5E7A1)",
                   transition: "width 1.3s cubic-bezier(0.23,1,0.32,1)",
                 }}
               />
@@ -94,7 +94,7 @@ export function LoadingState() {
         <div
           className="pointer-events-none absolute inset-0 rounded-[14px]"
           style={{
-            background: "radial-gradient(ellipse 60% 80% at 0% 50%, rgba(244,63,94,0.04) 0%, transparent 70%)",
+            background: "radial-gradient(ellipse 60% 80% at 0% 50%, rgba(212,175,55,0.03) 0%, transparent 70%)",
           }}
         />
       </div>

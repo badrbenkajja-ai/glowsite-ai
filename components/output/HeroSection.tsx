@@ -13,9 +13,9 @@ export function HeroSection({ data }: { data: HeroOutput }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(244,63,94,0.12)", border: "1px solid rgba(244,63,94,0.2)" }}
+            style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.18)" }}
           >
-            <Sparkles size={12} style={{ color: "var(--rose)" }} />
+            <Sparkles size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">Hero Section</span>
         </div>
@@ -24,7 +24,7 @@ export function HeroSection({ data }: { data: HeroOutput }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.25), rgba(184,148,31,0.12), transparent)" }}
       />
 
       <div className="space-y-4 py-2">
@@ -41,10 +41,10 @@ export function HeroSection({ data }: { data: HeroOutput }) {
           {data.subheadline}
         </p>
         <div className="inline-flex items-center gap-2">
-          <span style={{ color: "var(--rose)", fontSize: "0.5rem" }}>◈</span>
+          <span style={{ color: "#D4AF37", fontSize: "0.5rem" }}>◈</span>
           <p
             className="font-body font-medium"
-            style={{ fontSize: "0.875rem", color: "var(--rose)", letterSpacing: "0.04em" }}
+            style={{ fontSize: "0.875rem", color: "#D4AF37", letterSpacing: "0.04em" }}
           >
             {data.tagline}
           </p>

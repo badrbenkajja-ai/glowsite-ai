@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { SalonInput } from "@/lib/types";
 import { generateCopy } from "@/lib/generator";
+import { generateWebsite } from "@/lib/websiteGenerator";
 import { SalonForm } from "@/components/form/SalonForm";
 import { GeneratingState } from "@/components/GeneratingState";
 import { TiltCard } from "@/components/ui/TiltCard";
@@ -11,20 +12,20 @@ import { TiltCard } from "@/components/ui/TiltCard";
 type Phase = "idle" | "generating";
 
 const TICKER_ITEMS = [
-  { icon: "◈", label: "Hero Copy" },
-  { icon: "✦", label: "About Story" },
-  { icon: "◉", label: "Services" },
+  { icon: "◈", label: "Hero Section" },
+  { icon: "✦", label: "About Page" },
+  { icon: "◉", label: "Services Grid" },
   { icon: "◇", label: "Testimonials" },
   { icon: "✧", label: "FAQ Section" },
-  { icon: "◈", label: "SEO Metadata" },
-  { icon: "✦", label: "Call to Action" },
+  { icon: "◈", label: "Contact Form" },
+  { icon: "✦", label: "Full HTML Export" },
 ];
 
 const FEATURES = [
-  { icon: "✦", text: "8 premium sections" },
+  { icon: "✦", text: "Complete HTML website" },
   { icon: "◈", text: "SEO optimized" },
-  { icon: "◉", text: "Brand-matched tone" },
-  { icon: "◇", text: "Instant results" },
+  { icon: "◉", text: "Mobile responsive" },
+  { icon: "◇", text: "Instant download" },
 ];
 
 export function HomePageContent() {
@@ -38,9 +39,11 @@ export function HomePageContent() {
     await new Promise((resolve) => setTimeout(resolve, 2200));
 
     const result = generateCopy(input);
+    const html = generateWebsite(input, result);
 
     sessionStorage.setItem("glowsite_output", JSON.stringify(result));
     sessionStorage.setItem("glowsite_input", JSON.stringify(input));
+    sessionStorage.setItem("glowsite_html", html);
 
     router.push("/generate");
   }
@@ -73,8 +76,8 @@ export function HomePageContent() {
             className="font-display gradient-text leading-[1.05]"
             style={{ fontSize: "clamp(2.75rem, 7vw, 4.25rem)", fontWeight: 800 }}
           >
-            Your Salon&apos;s Website Copy,{" "}
-            <span style={{ fontStyle: "italic", fontWeight: 500 }}>Perfected.</span>
+            Your Business Website,{" "}
+            <span style={{ fontStyle: "italic", fontWeight: 500 }}>Generated.</span>
           </h1>
           <p
             className="font-body mx-auto"
@@ -85,7 +88,7 @@ export function HomePageContent() {
               maxWidth: "370px",
             }}
           >
-            Enter your salon details. Get premium copy for every page section — instantly.
+            Enter your business details. Get a complete, ready-to-use website — instantly.
           </p>
         </div>
 
@@ -117,7 +120,7 @@ export function HomePageContent() {
               <div
                 className="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 w-96 h-40"
                 style={{
-                  background: "radial-gradient(ellipse, rgba(244,63,94,0.12) 0%, transparent 70%)",
+                  background: "radial-gradient(ellipse, rgba(212,175,55,0.07) 0%, transparent 70%)",
                 }}
               />
               <SalonForm onGenerate={handleGenerate} generating={phase === "generating"} />
@@ -167,7 +170,7 @@ export function HomePageContent() {
           <div className="flex items-center gap-4 mb-12">
             <div
               className="h-px flex-1"
-              style={{ background: "linear-gradient(90deg, transparent, rgba(244,63,94,0.25), transparent)" }}
+              style={{ background: "linear-gradient(90deg, transparent, rgba(212,175,55,0.2), transparent)" }}
             />
             <span
               className="font-mono"
@@ -177,7 +180,7 @@ export function HomePageContent() {
             </span>
             <div
               className="h-px flex-1"
-              style={{ background: "linear-gradient(90deg, transparent, rgba(139,92,246,0.25), transparent)" }}
+              style={{ background: "linear-gradient(90deg, transparent, rgba(212,175,55,0.2), transparent)" }}
             />
           </div>
           <GeneratingState />

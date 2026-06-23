@@ -68,7 +68,7 @@ export function SidebarNav() {
           </span>
           <span
             className="font-mono"
-            style={{ fontSize: "0.55rem", letterSpacing: "0.12em", color: "var(--rose)" }}
+            style={{ fontSize: "0.55rem", letterSpacing: "0.12em", color: "#D4AF37" }}
           >
             {activeIndex + 1} / {SECTIONS.length}
           </span>
@@ -78,7 +78,7 @@ export function SidebarNav() {
             className="h-full rounded-full"
             style={{
               width: `${progress}%`,
-              background: "linear-gradient(90deg, var(--rose), var(--violet))",
+              background: "linear-gradient(90deg, #B8941F, #D4AF37, #F5E7A1)",
               transition: "width 0.6s cubic-bezier(0.23,1,0.32,1)",
             }}
           />
@@ -96,29 +96,29 @@ export function SidebarNav() {
             onClick={() => scrollTo(id)}
             className="flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-left transition-all duration-200"
             style={{
-              background: isActive ? "rgba(244,63,94,0.08)" : "transparent",
-              border: isActive ? "1px solid rgba(244,63,94,0.18)" : "1px solid transparent",
+              background: isActive ? "rgba(212,175,55,0.07)" : "transparent",
+              border: isActive ? "1px solid rgba(212,175,55,0.18)" : "1px solid transparent",
             }}
           >
             <div
               className="w-5 h-5 flex items-center justify-center rounded-md flex-shrink-0 transition-all duration-200"
               style={{
                 background: isActive
-                  ? "rgba(244,63,94,0.18)"
+                  ? "rgba(212,175,55,0.14)"
                   : isPast
-                    ? "rgba(139,92,246,0.1)"
-                    : "rgba(255,255,255,0.04)",
+                    ? "rgba(212,175,55,0.06)"
+                    : "rgba(255,255,255,0.03)",
                 border: isActive
-                  ? "1px solid rgba(244,63,94,0.3)"
+                  ? "1px solid rgba(212,175,55,0.28)"
                   : isPast
-                    ? "1px solid rgba(139,92,246,0.2)"
+                    ? "1px solid rgba(212,175,55,0.14)"
                     : "1px solid rgba(255,255,255,0.06)",
               }}
             >
               {isPast ? (
-                <CheckCircle2 size={10} style={{ color: "var(--violet)" }} />
+                <CheckCircle2 size={10} style={{ color: "#D4AF37" }} />
               ) : (
-                <Icon size={10} style={{ color: isActive ? "var(--rose)" : "var(--text-muted)" }} />
+                <Icon size={10} style={{ color: isActive ? "#D4AF37" : "var(--text-muted)" }} />
               )}
             </div>
 
@@ -136,7 +136,7 @@ export function SidebarNav() {
             {isActive && (
               <div
                 className="ml-auto w-1 h-1 rounded-full flex-shrink-0"
-                style={{ background: "var(--rose)" }}
+                style={{ background: "#D4AF37" }}
               />
             )}
           </button>
@@ -147,7 +147,7 @@ export function SidebarNav() {
       <div className="mt-5 px-1 space-y-2.5">
         <div
           className="h-px w-full"
-          style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.2), rgba(139,92,246,0.2), transparent)" }}
+          style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.2), rgba(184,148,31,0.1), transparent)" }}
         />
         <p
           className="font-mono"

@@ -10,9 +10,9 @@ export function AboutSection({ data }: { data: string }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(139,92,246,0.12)", border: "1px solid rgba(139,92,246,0.22)" }}
+            style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.16)" }}
           >
-            <Info size={12} style={{ color: "var(--violet)" }} />
+            <Info size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">About</span>
         </div>
@@ -21,7 +21,7 @@ export function AboutSection({ data }: { data: string }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.2), rgba(184,148,31,0.1), transparent)" }}
       />
 
       <p

@@ -3,12 +3,29 @@
 import { useState } from "react";
 import { ServiceTagInput } from "./ServiceTagInput";
 import { StyleSelector } from "./StyleSelector";
-import { SalonInput, SalonStyle } from "@/lib/types";
+import { BusinessTypeSelector } from "./BusinessTypeSelector";
+import { SalonInput, SalonStyle, BusinessType } from "@/lib/types";
 
 interface SalonFormProps {
   onGenerate: (input: SalonInput) => void;
   generating: boolean;
 }
+
+const NAME_LABEL: Record<BusinessType, string> = {
+  "salon":         "Salon Name",
+  "spa":           "Spa Name",
+  "barbershop":    "Barbershop Name",
+  "beauty-clinic": "Clinic Name",
+  "nail-studio":   "Studio Name",
+};
+
+const SERVICE_PLACEHOLDER: Record<BusinessType, string> = {
+  "salon":         "Balayage, Haircut, Color, Keratin…",
+  "spa":           "Massage, Facial, Body Wrap, Sauna…",
+  "barbershop":    "Fade, Beard Trim, Hot Shave, Lineup…",
+  "beauty-clinic": "HydraFacial, Chemical Peel, Microneedling…",
+  "nail-studio":   "Gel Manicure, Nail Art, Pedicure, Acrylic…",
+};
 
 export function SalonForm({ onGenerate, generating }: SalonFormProps) {
   const [form, setForm] = useState<SalonInput>({
@@ -16,6 +33,7 @@ export function SalonForm({ onGenerate, generating }: SalonFormProps) {
     city: "",
     services: [],
     style: "luxury",
+    businessType: "salon",
   });
 
   function setField<K extends keyof SalonInput>(key: K, value: SalonInput[K]) {
@@ -35,10 +53,16 @@ export function SalonForm({ onGenerate, generating }: SalonFormProps) {
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
 
+      <BusinessTypeSelector
+        value={form.businessType}
+        onChange={(businessType) => setField("businessType", businessType)}
+        disabled={generating}
+      />
+
       {/* Name + City */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="space-y-2">
-          <label className="label-ui block">Salon Name</label>
+          <label className="label-ui block">{NAME_LABEL[form.businessType]}</label>
           <input
             value={form.name}
             onChange={(e) => setField("name", e.target.value)}
@@ -65,6 +89,7 @@ export function SalonForm({ onGenerate, generating }: SalonFormProps) {
         services={form.services}
         onChange={(services) => setField("services", services)}
         disabled={generating}
+        placeholder={SERVICE_PLACEHOLDER[form.businessType]}
       />
 
       <StyleSelector

@@ -1,10 +1,12 @@
 export type SalonStyle = "luxury" | "modern" | "boho" | "classic";
+export type BusinessType = "salon" | "spa" | "barbershop" | "beauty-clinic" | "nail-studio";
 
 export interface SalonInput {
   name: string;
   city: string;
   services: string[];
   style: SalonStyle;
+  businessType: BusinessType;
 }
 
 export interface HeroOutput {

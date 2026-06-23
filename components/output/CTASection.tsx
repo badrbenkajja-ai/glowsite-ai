@@ -13,9 +13,9 @@ export function CTASection({ data }: { data: CTAOutput }) {
         <div className="flex items-center gap-2.5">
           <div
             className="w-6 h-6 rounded-lg flex items-center justify-center shrink-0"
-            style={{ background: "rgba(244,63,94,0.12)", border: "1px solid rgba(244,63,94,0.2)" }}
+            style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.18)" }}
           >
-            <Zap size={12} style={{ color: "var(--rose)" }} />
+            <Zap size={12} style={{ color: "#D4AF37" }} />
           </div>
           <span className="section-badge">Call to Action</span>
         </div>
@@ -24,24 +24,24 @@ export function CTASection({ data }: { data: CTAOutput }) {
 
       <div
         className="h-px w-full"
-        style={{ background: "linear-gradient(90deg, rgba(244,63,94,0.3), rgba(139,92,246,0.3), transparent)" }}
+        style={{ background: "linear-gradient(90deg, rgba(212,175,55,0.22), rgba(184,148,31,0.1), transparent)" }}
       />
 
       {/* Preview */}
       <div
         className="relative flex flex-col items-center justify-center text-center py-12 px-6 rounded-xl overflow-hidden"
         style={{
-          background: "linear-gradient(135deg, rgba(244,63,94,0.06) 0%, rgba(139,92,246,0.06) 50%, rgba(99,102,241,0.04) 100%)",
-          border: "1px solid rgba(244,63,94,0.12)",
+          background: "linear-gradient(135deg, rgba(212,175,55,0.06) 0%, rgba(184,148,31,0.04) 60%, rgba(20,20,20,0) 100%)",
+          border: "1px solid rgba(212,175,55,0.12)",
         }}
       >
         <div
           className="pointer-events-none absolute inset-0"
-          style={{ background: "radial-gradient(ellipse 60% 50% at 50% 100%, rgba(244,63,94,0.1) 0%, transparent 70%)" }}
+          style={{ background: "radial-gradient(ellipse 60% 50% at 50% 100%, rgba(212,175,55,0.07) 0%, transparent 70%)" }}
         />
         <div
           className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full"
-          style={{ border: "1px solid rgba(244,63,94,0.06)", animation: "glow-breathe 6s ease-in-out infinite" }}
+          style={{ border: "1px solid rgba(212,175,55,0.07)", animation: "glow-breathe 6s ease-in-out infinite" }}
         />
 
         <h3

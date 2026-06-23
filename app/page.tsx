@@ -12,34 +12,34 @@ export default function HomePage() {
       <div
         className="pointer-events-none fixed z-0"
         style={{
-          width: 640, height: 640,
-          background: "rgba(139,92,246,0.13)",
-          top: "-15%", left: "-12%",
+          width: 700, height: 700,
+          background: "rgba(212,175,55,0.05)",
+          top: "-18%", left: "-15%",
           borderRadius: "50%",
-          filter: "blur(100px)",
-          animation: "glow-breathe 9s ease-in-out infinite",
+          filter: "blur(120px)",
+          animation: "glow-breathe 11s ease-in-out infinite",
         }}
       />
       <div
         className="pointer-events-none fixed z-0"
         style={{
-          width: 520, height: 520,
-          background: "rgba(244,63,94,0.1)",
-          top: "5%", right: "-14%",
+          width: 560, height: 560,
+          background: "rgba(212,175,55,0.04)",
+          top: "5%", right: "-16%",
           borderRadius: "50%",
-          filter: "blur(100px)",
-          animation: "glow-breathe 12s ease-in-out infinite 2s",
+          filter: "blur(110px)",
+          animation: "glow-breathe 14s ease-in-out infinite 3s",
         }}
       />
       <div
         className="pointer-events-none fixed z-0"
         style={{
-          width: 380, height: 380,
-          background: "rgba(236,72,153,0.08)",
-          bottom: "-8%", left: "35%",
+          width: 400, height: 400,
+          background: "rgba(245,231,161,0.025)",
+          bottom: "-10%", left: "38%",
           borderRadius: "50%",
-          filter: "blur(80px)",
-          animation: "glow-breathe 15s ease-in-out infinite 5s",
+          filter: "blur(90px)",
+          animation: "glow-breathe 17s ease-in-out infinite 6s",
         }}
       />
 
